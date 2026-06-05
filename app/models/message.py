@@ -1,0 +1,23 @@
+from sqlalchemy import (
+    Column,
+    Integer,
+    Text,
+    ForeignKey
+)
+
+from app.database.base import Base
+
+class Message(Base):
+
+    __tablename__ = "messages"
+
+    id = Column(Integer, primary_key=True)
+
+    session_id = Column(
+        Integer,
+        ForeignKey("chat_sessions.id")
+    )
+
+    role = Column(Text)
+
+    message = Column(Text)

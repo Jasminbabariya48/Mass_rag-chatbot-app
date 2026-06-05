@@ -113,3 +113,6 @@ httpx==0.28.1
 tqdm==4.67.1
 requests==2.32.3
 orjson==3.10.18
+
+
+pydantic-settings
